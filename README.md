@@ -63,6 +63,10 @@ npm test
 
 GitHub Actions runs the tests and CodeQL.
 
+## Physical edition 💿
+
+Stationsbord exists on an actual disc. GitHub burned a snapshot to DVD, so the board now has something most timetables lack: a shelf life measured in shelves. [About the disc](PRESERVATION.md).
+
 ## Train illustrations
 
 Train drawings are by **Marc Le Gad / [MLGTraffic](http://www.mlgtraffic.net/Coll_BNL_E.htm)**. The **LIMAX EMU illustrations by Dave Van Cauwenberghe** are a continuation based on MLGTraffic, stored as PNGs.
