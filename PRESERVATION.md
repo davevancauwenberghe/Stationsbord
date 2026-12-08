@@ -2,9 +2,13 @@
 
 In July 2026, after Sony announced the end of PlayStation game discs from 2028, GitHub offered a limited run of public repositories on physical media. Stationsbord got one. No download bar, no licence server, just a DVD.
 
+![Scan of the blue GitHub DVD, labelled @davevancauwenberghe, 2026-11-23](docs/stationsbord-dvd.jpg)
+
+*Proof of physical existence. It says "GitHub CD" and "DVD-ROM", because naming things is hard.*
+
 | | |
 | --- | --- |
-| Medium | DVD |
+| Medium | DVD-ROM |
 | Archived on | 23 November 2026 |
 | Contents | The `stationsbord` project files, without submodules |
 | Commit | [`73b0bbf`](https://github.com/davevancauwenberghe/stationsbord/tree/73b0bbf5e998cbccccc45f01bdb3777f045dce6c) (`73b0bbf5e998cbccccc45f01bdb3777f045dce6c`) |
