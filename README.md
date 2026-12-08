@@ -63,7 +63,7 @@ npm test
 
 GitHub Actions runs the tests and CodeQL.
 
-## Physical edition 💿
+## Physical edition
 
 Stationsbord exists on an actual disc. GitHub burned a snapshot to DVD, so the board now has something most timetables lack: a shelf life measured in shelves. [About the disc](PRESERVATION.md).
 
